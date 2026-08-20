@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Documentação · Vollmed</title>
+  <meta name="description" content="Documentação técnica e de produto do Vollmed — sistema de agendamento médico em Django.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🩺</text></svg>">
+  <link rel="stylesheet" href="assets/styles.css?v=2">
+</head>
+<body>
+  <header class="topbar" id="topbar">
+    <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
+    <a class="brand" href="#/" aria-label="Documentação Vollmed — início">
+      <span class="brand-text">Documentação</span>
+      <svg class="brand-logo" viewBox="0 0 150 30" role="img" aria-label="Vollmed" fill="none">
+        <rect x="4" y="4" width="22" height="22" rx="6" stroke="currentColor" stroke-width="2.4"/>
+        <path d="M15 9.5 V20.5 M9.5 15 H20.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+        <text x="33" y="22" fill="currentColor" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif"
+              font-size="19" font-weight="800" letter-spacing="-0.3">Vollmed</text>
+      </svg>
+    </a>
+    <nav class="product-switch" id="productSwitch"></nav>
+    <div class="topbar-spacer"></div>
+    <button class="icon-btn" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
+  </header>
+
+  <div class="layout" id="layout">
+    <aside class="sidebar" id="sidebar" aria-label="Navegação da documentação"></aside>
+    <div class="sidebar-backdrop" id="backdrop"></div>
+    <main class="content" id="content"></main>
+    <nav class="toc" id="toc" aria-label="Nesta página"></nav>
+  </div>
+
+  <!-- Bibliotecas: renderizador de Markdown e diagramas Mermaid -->
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10.9.1/dist/mermaid.min.js"></script>
+  <script src="assets/data.js?v=1"></script>
+  <script src="assets/app.js?v=2"></script>
+</body>
+</html>
